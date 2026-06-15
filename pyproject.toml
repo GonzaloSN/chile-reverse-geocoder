@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chile-reverse-geocoder"
+version = "0.1.0"
+description = "Offline administrative reverse geocoding for Chile (region, province, commune)"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Gonzalo Sepúlveda Navarrete", email = "sepulveda.navarrete1996@gmail.com" }]
+requires-python = ">=3.10"
+keywords = ["geocoding", "chile", "reverse-geocoding", "gis", "offline", "spatial"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: GIS",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+]
+dependencies = [
+    "shapely>=2.0",
+    "pyogrio>=0.9",
+    "pyarrow>=13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/gonzalosn/chile-reverse-geocoder"
+"Bug Tracker" = "https://github.com/gonzalosn/chile-reverse-geocoder/issues"
+
+[tool.setuptools]
+license-files = ["LICENSE", "NOTICE"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+chile_reverse_geocoder = ["data/*.parquet"]
