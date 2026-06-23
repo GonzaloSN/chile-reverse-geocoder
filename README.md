@@ -80,10 +80,10 @@ lookup(-33.4489, -70.6693, level="city")  # raises InvalidLevelError
 
 ## Descripción técnica
 
-- **Offline**: No realiza llamadas a servicios externos. Los datos están empaquetados dentro de la librería (~2 MB).
+- **Offline**: No realiza llamadas a servicios externos. Los datos están empaquetados dentro de la librería (~3 MB).
 - **Sin API keys**: No requiere configuración de credenciales.
 - **Índice espacial STRtree**: Usa `shapely.STRtree` para búsqueda espacial eficiente O(log n). El índice se construye una sola vez (lazy loading) y se reutiliza en llamadas sucesivas mediante un singleton en memoria.
-- **Datos**: División Político-Administrativa (DPA) de Chile con 345 comunas. Almacenado en formato GeoParquet con geometrías simplificadas.
+- **Datos**: División Política Administrativa (DPA) de Chile con 345 comunas. Almacenado en formato GeoParquet con geometrías simplificadas. CRS: EPSG:4326 (WGS84).
 
 ## Dependencias
 

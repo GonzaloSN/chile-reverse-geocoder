@@ -3,8 +3,8 @@ from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
 
-import shapely
 import pyarrow.parquet as pq
+import shapely
 
 _DATA_PATH = Path(__file__).parent / "data" / "dpa.parquet"
 

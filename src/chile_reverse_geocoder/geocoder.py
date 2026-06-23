@@ -77,5 +77,8 @@ def lookup(lat: float, lon: float, level: str | None = None) -> dict | None:
     if level == "region":
         return {"region": attrs["REGION"][idx], "region_code": attrs["CUT_REG"][idx]}
     if level == "province":
-        return {"province": attrs["PROVINCIA"][idx], "province_code": attrs["CUT_PROV"][idx]}
+        return {
+            "province": attrs["PROVINCIA"][idx],
+            "province_code": attrs["CUT_PROV"][idx],
+        }
     return {"commune": attrs["COMUNA"][idx], "commune_code": attrs["CUT_COM"][idx]}
